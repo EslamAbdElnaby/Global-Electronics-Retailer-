@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{D2ABAB84-BF74-430A-B69E-9DC6D40DDA17}") = "Global Electronics Retailer - SSAS", "Global Electronics Retailer - SSAS.dwproj", "{6A1C04E6-3BBD-C437-550F-F65F1D648C8F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6A1C04E6-3BBD-C437-550F-F65F1D648C8F}.Development|Default.ActiveCfg = Development
+		{6A1C04E6-3BBD-C437-550F-F65F1D648C8F}.Development|Default.Build.0 = Development
+		{6A1C04E6-3BBD-C437-550F-F65F1D648C8F}.Development|Default.Deploy.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EF23CA1B-CE28-4890-B3B5-55676544D475}
+	EndGlobalSection
+EndGlobal

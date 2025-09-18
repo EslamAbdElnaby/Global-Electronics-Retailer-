@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Global Electronics Retailer - Project\\Global Electronics Retailer - SSAS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1C04E6-3BBD-C437-550F-F65F1D648C8F}|Global Electronics Retailer - SSAS.dwproj|D:\\Global Electronics Retailer - Project\\Global Electronics Retailer - SSAS\\Products.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{6A1C04E6-3BBD-C437-550F-F65F1D648C8F}|Global Electronics Retailer - SSAS.dwproj|solutionrelative:Products.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1C04E6-3BBD-C437-550F-F65F1D648C8F}|Global Electronics Retailer - SSAS.dwproj|D:\\Global Electronics Retailer - Project\\Global Electronics Retailer - SSAS\\Store_Cube.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{6A1C04E6-3BBD-C437-550F-F65F1D648C8F}|Global Electronics Retailer - SSAS.dwproj|solutionrelative:Store_Cube.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Store_Cube.cube",
+              "DocumentMoniker": "D:\\Global Electronics Retailer - Project\\Global Electronics Retailer - SSAS\\Store_Cube.cube",
+              "RelativeDocumentMoniker": "Store_Cube.cube",
+              "ToolTip": "D:\\Global Electronics Retailer - Project\\Global Electronics Retailer - SSAS\\Store_Cube.cube",
+              "RelativeToolTip": "Store_Cube.cube",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-19T12:52:43.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Products.cube [Design]",
+              "DocumentMoniker": "D:\\Global Electronics Retailer - Project\\Global Electronics Retailer - SSAS\\Products.cube",
+              "RelativeDocumentMoniker": "Products.cube",
+              "ToolTip": "D:\\Global Electronics Retailer - Project\\Global Electronics Retailer - SSAS\\Products.cube [Design]",
+              "RelativeToolTip": "Products.cube [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-19T12:49:19.45Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

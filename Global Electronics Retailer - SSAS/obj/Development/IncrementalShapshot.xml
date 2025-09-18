@@ -1,0 +1,187 @@
+﻿<DeploymentSnapshot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Target>
+    <Database>Global Electronics Retailer - SSAS</Database>
+    <Server>localhost</Server>
+    <ConnectionString>Data Source=localhost;Timeout=0</ConnectionString>
+  </Target>
+  <Options>
+    <TransactionalDeployment>false</TransactionalDeployment>
+    <PartitionDeployment>DeployPartitions</PartitionDeployment>
+    <RoleDeployment>DeployRolesRetainMembers</RoleDeployment>
+    <ProcessingOption>DoNotProcess</ProcessingOption>
+    <OutputScript></OutputScript>
+    <ImpactAnalysisFile></ImpactAnalysisFile>
+    <ConfigurationSettingsDeployment>Deploy</ConfigurationSettingsDeployment>
+    <OptimizationSettingsDeployment>Deploy</OptimizationSettingsDeployment>
+    <WriteBackTableCreation>UseExisting</WriteBackTableCreation>
+  </Options>
+  <Snapshot>
+    <ObjectSnapshots>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
+        <TimeStamp>bRlCbOxWBqiJVRYJEYjguwUvsdk=7/23/2025 10:31:57 PM7/23/2025 10:31:56 PM</TimeStamp>
+        <ID>
+          <String>Global Electronics Retailer DWH</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>J0wj22VQp4xNuIvDcHZMtEWLvBI=7/24/2025 2:38:18 AM7/23/2025 10:33:12 PM</TimeStamp>
+        <ID>
+          <String>Global Electronics Retailer - View</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>zNZz26MVev7Z/v8fU7JAfixVTEo=7/24/2025 2:39:05 AM7/24/2025 2:39:04 AM</TimeStamp>
+        <ID>
+          <String>Products-View</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>j+lOx5rbdtoZ9mjsLEv85s8f5V0=7/24/2025 2:46:17 AM7/24/2025 2:46:17 AM</TimeStamp>
+        <ID>
+          <String>Customers-View</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>9wHR3nQ6ug6KsN33rMWjUVqAYo4=7/24/2025 2:51:44 AM7/24/2025 2:51:43 AM</TimeStamp>
+        <ID>
+          <String>Currency-View</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>LRzOPZKrxTEyvH31C7fjqD88tv0=7/24/2025 7:28:13 PM7/24/2025 7:28:13 PM</TimeStamp>
+        <ID>
+          <String>All-View</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>PS1kjfCOe1SFfr+6x0FqTZSd87Q=7/23/2025 10:54:58 PM7/23/2025 10:49:59 PM</TimeStamp>
+        <ID>
+          <String>Dim Store</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>XrArjWrOOM3ADsu3AVtD2WkCoTs=7/23/2025 10:56:11 PM7/23/2025 10:49:59 PM</TimeStamp>
+        <ID>
+          <String>Fact Order Lines</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>xo16tp+UiZzYOy4XT766Ld93sx8=7/24/2025 2:42:40 AM7/24/2025 2:41:09 AM</TimeStamp>
+        <ID>
+          <String>Dim Product</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>sfwCuFwewNTku0XqKSgK4vUtDwY=7/24/2025 2:48:02 AM7/24/2025 2:46:44 AM</TimeStamp>
+        <ID>
+          <String>Dim Customer</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>90Y2pg2EwLH6xMYB/b1juios+So=7/24/2025 2:53:58 AM7/24/2025 2:52:59 AM</TimeStamp>
+        <ID>
+          <String>Dim Currency</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>NjPKzyFCdRJLo76Upypsqj9OKqc=7/24/2025 7:31:44 PM7/24/2025 2:58:36 AM</TimeStamp>
+        <ID>
+          <String>Dim Currency 1</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>x0v1ZA1BHjhF1gSQoPvZgki1ryI=7/24/2025 2:59:58 AM7/24/2025 2:58:36 AM</TimeStamp>
+        <ID>
+          <String>Dim Store 1</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>oQKp/yMpF1Ki6uHMIEhNC5ckhA4=7/24/2025 3:00:18 AM7/24/2025 2:58:36 AM</TimeStamp>
+        <ID>
+          <String>Dim Product 1</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>92jD0CZJaoDD5VAVqvqfZKZLI1E=7/24/2025 3:01:04 AM7/24/2025 2:58:36 AM</TimeStamp>
+        <ID>
+          <String>Dim Date</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>yb3ZFfCyUQM9o3xaWzCjUMlUuT4=7/24/2025 3:01:43 AM7/24/2025 2:58:36 AM</TimeStamp>
+        <ID>
+          <String>Dim Customer 1</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>YpziA3+fejrCjUQbK5LJ3mS4T7U=7/24/2025 7:33:41 PM7/24/2025 7:28:42 PM</TimeStamp>
+        <ID>
+          <String>Fact Order Lines 1</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>lYNlkCvTFNOV0AZKuHJh1iE0X7E=8/19/2025 4:35:38 PM7/23/2025 10:49:59 PMTQbBSECV3DT4YBmSxKm8S6sgZu4=7/24/2025 2:37:15 AM7/23/2025 10:49:59 PM</TimeStamp>
+        <ID>
+          <String>Store_Cube</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>KK9pVp8FfLHTja6x/PewnZrvxR4=8/19/2025 4:35:38 PM7/24/2025 2:41:09 AMJsvTNOsiF4LxlBFiUZhiVmSjss0=7/24/2025 4:09:38 PM7/24/2025 2:41:09 AM</TimeStamp>
+        <ID>
+          <String>Products-View</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>xgvFvF/HQUkEMt3oy86GZgzlaSg=7/24/2025 7:16:42 PM7/24/2025 2:46:44 AMXKHAhf0DbDPNAaYCX57iblbuV0g=7/24/2025 6:51:16 PM7/24/2025 2:46:44 AM</TimeStamp>
+        <ID>
+          <String>Customers</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>n7Lh984PKfOMKyVYqDqJ31FV0KU=7/24/2025 2:53:55 AM7/24/2025 2:52:59 AMTezk1NwAn+vubjtjJ8ReYP+TezI=7/24/2025 2:52:59 AM7/24/2025 2:52:59 AM</TimeStamp>
+        <ID>
+          <String>Currency</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>3AJif7G4YDuET7NrGUHNtHyD8LA=7/24/2025 8:19:16 PM7/24/2025 7:28:42 PMxOXD8A2+38dCajhj3G4oRWeSCvw=7/24/2025 8:19:16 PM7/24/2025 7:28:42 PM</TimeStamp>
+        <ID>
+          <String>All</String>
+        </ID>
+      </ObjectSnapshot>
+    </ObjectSnapshots>
+    <DatabaseSnapshot>
+      <Type>Microsoft.AnalysisServices.Database</Type>
+      <TimeStamp>j/el9q5yyLwsEkfvtjlNTIZ+rMo=7/23/2025 10:29:16 PM7/23/2025 10:29:15 PM</TimeStamp>
+      <ID>
+        <String>Global Electronics Retailer - SSAS</String>
+      </ID>
+    </DatabaseSnapshot>
+    <Granularity>Coarse</Granularity>
+  </Snapshot>
+  <AssemblyLocations />
+  <ProcessingComplete>true</ProcessingComplete>
+  <LastDeployed>2025-08-19T13:37:53.216667Z</LastDeployed>
+</DeploymentSnapshot>

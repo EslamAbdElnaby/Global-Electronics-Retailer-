@@ -1,0 +1,690 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="21db30ff-b1dd-4fe3-aa62-a1a30b4eaf8d" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Store_Cube</ID>
+  <Name>Store_Cube</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="8" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-12016" scrolltop="-724" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="92" x="20743" y="12806" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900144420100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Fact_OrderLines" left="20" top="6819" logicalid="4" controlid="1" masterid="0" hint1="0" hint2="0" width="3307" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000eb0c000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Fact_OrderLines" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Store" left="84" top="1092" logicalid="5" controlid="2" masterid="0" hint1="0" hint2="0" width="3122" height="4419" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000320c000043110000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Store" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="146" top="5012" logicalid="6" controlid="3" masterid="0" hint1="0" hint2="0" width="799" height="2107" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__Fact_Orde__Store__4316F928]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="1" sourceattachpoint="1" destattachpoint="0" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="545" y="5511" />
+              <point x="545" y="6165" />
+              <point x="573" y="6165" />
+              <point x="573" y="6819" />
+            </connector>
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-12016</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-724</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>1092</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>92</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="6bebe57b-8ed3-4908-a1a6-a9f43bdadb6e">
+      <ID>Fact Order Lines</ID>
+      <Name>Fact Order Lines</Name>
+      <DimensionID>Fact Order Lines</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="602589f5-4058-4a4c-8044-d76373c15653">
+          <AttributeID>Orderlineskey</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="efc26e56-a255-4f89-a062-81f5b1959762">
+          <AttributeID>Currencykey</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="fb709ec0-927b-4762-8755-d71ab422eab2">
+          <AttributeID>Store Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="f0700dff-4bb3-4fae-b83e-cc5de10979c3">
+          <AttributeID>Product Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="7facce40-b6e4-4bcb-b742-1850f0d68eb1">
+          <AttributeID>Order Date Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="91841f81-6719-4da3-a529-94052d7b2189">
+          <AttributeID>Delivery Date Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="5e6bb190-9ba9-4eae-86b9-3b07d2131f9c">
+          <AttributeID>Customer Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0b3911ae-af3d-4257-89a3-ee54db27f3f9">
+          <AttributeID>Order Number</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="bf6f0a0b-0450-4d40-971f-1c85922ceaf8">
+          <AttributeID>Line Item</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0aa858d0-7c6f-4459-85be-162694756815">
+          <AttributeID>Order Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="87f99076-9505-4421-841b-0a4a3caef1bb">
+          <AttributeID>Delivery Date</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="57b2150a-0d5e-43ae-ae5c-f4afc5d456f3">
+      <ID>Dim Store</ID>
+      <Name>Dim Store</Name>
+      <DimensionID>Dim Store</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="fb1ad38c-3481-4ca2-b8d8-0a1874bd1e06">
+          <AttributeID>Store Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1ef9d78a-6127-4aec-9e8d-cb51a921671e">
+          <AttributeID>Store ID</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="f943fe22-00c5-4d4d-9629-9fea9aacb8ad">
+          <AttributeID>Square Meters</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c24d9ede-3fac-472a-958d-d4f5dc63cab4">
+          <AttributeID>Open Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0e07f3d4-d5a9-4f04-aa45-3d1e7977665c">
+          <AttributeID>State</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="9f80aad9-87a3-4394-b1b5-9de7af1e3f59">
+          <AttributeID>Country</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="079d6e84-a82a-4b09-ba44-80aa85708e07">
+          <AttributeID>Tax Rate</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e51bdd06-7603-46f7-b986-ef1c3f443716">
+          <AttributeID>Continent</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+  </Dimensions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="fb57563d-9650-495d-acc6-e2be2340f699">
+      <ID>Fact Order Lines</ID>
+      <Name>Fact Order Lines</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="41575973-a36f-46de-90f6-5a807a63dba9">
+          <ID>Order Number</ID>
+          <Name>Order Number</Name>
+          <Source dwd:design-time-name="b75d6a34-1ea0-4873-8fd5-2a958fc04d1b">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="0060e74e-0118-4642-b9e6-f23c650d0f1a">
+              <TableID>dbo_Fact_OrderLines</TableID>
+              <ColumnID>OrderNumber</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="4c1f6210-0af6-4610-887a-cf4d4348d90f">
+          <ID>Line Item</ID>
+          <Name>Line Item</Name>
+          <Source dwd:design-time-name="60920632-ac9c-42a3-bf7d-3b52dbaa1aa7">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="5637f612-8619-4213-abec-8de1f6ec0565">
+              <TableID>dbo_Fact_OrderLines</TableID>
+              <ColumnID>LineItem</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="565936a8-0769-4187-b18e-6e2687bdc7f5">
+          <ID>Quantity</ID>
+          <Name>Quantity</Name>
+          <Source dwd:design-time-name="907348e3-82be-40e7-83a8-1994513012cf">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="8c9b36d9-0809-4b99-a8aa-0874a4e8efe3">
+              <TableID>dbo_Fact_OrderLines</TableID>
+              <ColumnID>Quantity</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="7457e294-f678-48b1-a104-db4c0b90c876">
+          <ID>Line Total</ID>
+          <Name>Line Total</Name>
+          <Source dwd:design-time-name="74d12554-2d6d-4317-a869-ac60e20894a6">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="fd017c37-4188-4cd5-9cfe-e989c4a67bf6">
+              <TableID>dbo_Fact_OrderLines</TableID>
+              <ColumnID>LineTotal</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="c12d53dd-248e-4b65-9353-694c1b20d548">
+          <ID>Tax Amt</ID>
+          <Name>Tax Amt</Name>
+          <Source dwd:design-time-name="cc37dde7-f6e4-41af-bd84-3e7484af496f">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="01b02203-cb90-4f2c-b5e1-8b00f9b21dcd">
+              <TableID>dbo_Fact_OrderLines</TableID>
+              <ColumnID>TaxAmt</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="49c61e29-36bb-4578-9511-cb2402832577">
+          <ID>Freight Amt</ID>
+          <Name>Freight Amt</Name>
+          <Source dwd:design-time-name="e47e4e88-607c-4155-a7e0-06f00b128c1c">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="090d6d49-4e3f-4197-861e-9b21f76587ae">
+              <TableID>dbo_Fact_OrderLines</TableID>
+              <ColumnID>FreightAmt</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="8020eccd-02fc-4931-8966-21394c7ec4fc">
+          <ID>Fact Order Lines Count</ID>
+          <Name>Fact Order Lines Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="72e5dc4a-9843-43bb-91df-40bfcf8ef76c">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="d67489a7-fee4-49d5-95be-b659a6b7b183">
+              <TableID>dbo_Fact_OrderLines</TableID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="e5c3c546-0434-4cf5-8ac3-c292d73425b9">
+          <ID>Line Total - Fact Order Lines</ID>
+          <Name>Line Total - Fact Order Lines</Name>
+          <Source dwd:design-time-name="ef15ffc0-55d9-4351-97c2-f4128ef9afb0">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="52497f42-d5a8-44b8-9785-4dad9f465ba5">
+              <TableID>dbo_Fact_OrderLines</TableID>
+              <ColumnID>LineTotal</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="21c95681-ce62-42c1-88ce-d96d44281b31">
+          <ID>Tax Amt - Fact Order Lines</ID>
+          <Name>Tax Amt - Fact Order Lines</Name>
+          <Source dwd:design-time-name="d66802aa-cce9-484a-8dd4-033bf16ff29e">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="f2f27b58-09db-401b-b7c4-6dcebec1f304">
+              <TableID>dbo_Fact_OrderLines</TableID>
+              <ColumnID>TaxAmt</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="3409d0ff-7a79-411d-a9d8-b111b31d985f">
+          <ID>Freight Amt - Fact Order Lines</ID>
+          <Name>Freight Amt - Fact Order Lines</Name>
+          <Source dwd:design-time-name="cc30b4b9-f848-4931-8f53-ff394c005efe">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="c3c176d8-8adc-40be-b389-bb521074fe4e">
+              <TableID>dbo_Fact_OrderLines</TableID>
+              <ColumnID>FreightAmt</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="9763ecfc-13fb-4eac-9f21-6e46b0bf5079">
+          <CubeDimensionID>Fact Order Lines</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="cf4afead-33c2-469f-9089-592025d864c5">
+              <AttributeID>Orderlineskey</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="81f6373e-f48b-4444-b126-168f4e5bc0c6">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="fa94089a-e068-4836-af44-d3c163a82f83">
+                    <TableID>dbo_Fact_OrderLines</TableID>
+                    <ColumnID>Orderlineskey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="55f3440c-b17f-4b63-b66d-b16ad330bea4">
+          <CubeDimensionID>Dim Store</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="58f2f889-ccbd-4a85-bff0-1954f887a907">
+              <AttributeID>Store Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="afde9bcc-b6f7-4daf-b74b-761e7902aa77">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="d007953f-0e4a-4153-b035-062598637ade">
+                    <TableID>dbo_Fact_OrderLines</TableID>
+                    <ColumnID>StoreKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="a8ed2940-967b-4ad1-9e8a-0d9dbbad1a81">
+      <ID>Dim Store</ID>
+      <Name>Dim Store</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="0a26ce64-3c09-4497-8704-ff0b12e5360b">
+          <ID>Store Key Distinct Count</ID>
+          <Name>Store Key Distinct Count</Name>
+          <AggregateFunction>DistinctCount</AggregateFunction>
+          <DataType>Integer</DataType>
+          <Source dwd:design-time-name="617c9a6d-d5c6-4d4d-abbd-6ca7d87e74e4">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="53ad38be-c9d9-4c27-9624-3a58889e1890">
+              <TableID>dbo_Dim_Store</TableID>
+              <ColumnID>StoreKey</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="6a703dea-931c-47a2-857b-bef791fab20f">
+          <CubeDimensionID>Dim Store</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="9e2592af-6ef3-4887-acf9-6bf45c9b97ca">
+              <AttributeID>Store Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="770c342f-2c64-4b97-9979-ac2bf0c7d7ac">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="961a9d91-1659-4400-96c3-38e79921c655">
+                    <TableID>dbo_Dim_Store</TableID>
+                    <ColumnID>StoreKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="eeb7d130-3984-433f-8ea3-fc601c815166">
+      <ID>Dim Store 1</ID>
+      <Name>Dim Store 1</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="04e46b5b-ac8f-4d9c-863c-5760e7f14108">
+          <ID>State Distinct Count</ID>
+          <Name>State Distinct Count</Name>
+          <AggregateFunction>DistinctCount</AggregateFunction>
+          <DataType>Integer</DataType>
+          <Source dwd:design-time-name="07aa4450-7014-4895-b2dd-3d87cb42f178">
+            <DataType>WChar</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="fa77a5c2-a5a2-4c0e-b23d-cdd936ae95db">
+              <TableID>dbo_Dim_Store</TableID>
+              <ColumnID>State</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="534fd77f-7a65-469a-9890-1b9994bd9990">
+          <CubeDimensionID>Dim Store</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="b384f580-a1d3-418a-916c-080e68b6e0b2">
+              <AttributeID>Store Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="d6068399-3708-4db9-a7d2-2f33737e6a3a">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="226dbce1-7e5b-4ef5-88bd-ddd7113fc860">
+                    <TableID>dbo_Dim_Store</TableID>
+                    <ColumnID>StoreKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="d9f2eaf9-3e39-4c96-aa52-304f05ce2657">
+      <ID>Dim Store 2</ID>
+      <Name>Dim Store 2</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="8a743c35-c26b-467e-98b9-0635c8697b6b">
+          <ID>Country Distinct Count</ID>
+          <Name>Country Distinct Count</Name>
+          <AggregateFunction>DistinctCount</AggregateFunction>
+          <DataType>Integer</DataType>
+          <Source dwd:design-time-name="b6e6f866-11ab-441b-8bae-7cc5fc8c164e">
+            <DataType>WChar</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="e23eaa27-b914-420e-89e6-89b0cb81a730">
+              <TableID>dbo_Dim_Store</TableID>
+              <ColumnID>Country</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="107c5004-a819-45e2-bbb2-cc57681f101d">
+          <CubeDimensionID>Dim Store</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="22665849-e9dc-4eee-992b-453a8886620c">
+              <AttributeID>Store Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="4ecea2ca-b425-400b-b97b-654daf1b9b00">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="c17778d2-9f02-4a2b-8fb0-c44b65a07594">
+                    <TableID>dbo_Dim_Store</TableID>
+                    <ColumnID>StoreKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="eb9604b3-84e6-46af-b0d4-ea60a86ddac1">
+      <ID>Dim Store 3</ID>
+      <Name>Dim Store 3</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="dd47eefe-8ff3-42d9-a214-ef1e96cbc6b8">
+          <ID>Continent Distinct Count</ID>
+          <Name>Continent Distinct Count</Name>
+          <AggregateFunction>DistinctCount</AggregateFunction>
+          <DataType>Integer</DataType>
+          <Source dwd:design-time-name="499d9bb0-035e-4d9c-b780-ddd439bdbc03">
+            <DataType>WChar</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="375f290e-5fd5-4396-89a8-0687b1822534">
+              <TableID>dbo_Dim_Store</TableID>
+              <ColumnID>Continent</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="a64c484f-b696-435e-ab44-93276438bf36">
+          <CubeDimensionID>Dim Store</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="c105312c-33ef-4cff-a2a1-b2e4d8837976">
+              <AttributeID>Store Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="95d62fdf-e845-4fca-b25c-f9e28fb234c8">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="f8ab419b-84b3-4906-b5d6-86d04254b68f">
+                    <TableID>dbo_Dim_Store</TableID>
+                    <ColumnID>StoreKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="28a3fdd8-2efc-45d7-88cf-0987af9fdc95">
+      <ID>Fact Order Lines 1</ID>
+      <Name>Fact Order Lines 1</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="3e696836-ca5a-4c9c-b4af-a494c223b91f">
+          <ID>Order Number Distinct Count</ID>
+          <Name>Order Number Distinct Count</Name>
+          <AggregateFunction>DistinctCount</AggregateFunction>
+          <DataType>Integer</DataType>
+          <Source dwd:design-time-name="88439500-702e-42be-990c-c5b9fa85b6ef">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="94f339fc-f849-4bc3-a8d3-4f43c673b7d0">
+              <TableID>dbo_Fact_OrderLines</TableID>
+              <ColumnID>OrderNumber</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="d5ce20df-ca5e-43bf-9764-3ee0861a7985">
+          <CubeDimensionID>Fact Order Lines</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="9c773cdf-a3fd-4daf-93ca-dad5c20572a4">
+              <AttributeID>Orderlineskey</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="b551cce1-91a9-4ce9-a659-cdfdf2da6250">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="3eab5c4c-8339-4e73-b7d9-3ef18ab60150">
+                    <TableID>dbo_Fact_OrderLines</TableID>
+                    <ColumnID>Orderlineskey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="bc827583-d635-4a38-ad4c-3abb944d0e6a">
+          <CubeDimensionID>Dim Store</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="37ea367d-7d0a-436c-b539-e62bc15d59c6">
+              <AttributeID>Store Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="b276ba49-e8cc-4085-b97a-692f175a951a">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="d4ec85b7-5224-4379-9007-167b14007b4a">
+                    <TableID>dbo_Fact_OrderLines</TableID>
+                    <ColumnID>StoreKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="2e94a703-fe43-400f-875f-fd61d9d0e91c">
+      <ID>Fact Order Lines 2</ID>
+      <Name>Fact Order Lines 2</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="b82c5735-b461-45ef-b014-b0791e9ec209">
+          <ID>Orderlineskey Distinct Count</ID>
+          <Name>Orderlineskey Distinct Count</Name>
+          <AggregateFunction>DistinctCount</AggregateFunction>
+          <DataType>Integer</DataType>
+          <Source dwd:design-time-name="fc2854d1-75fe-4962-8a31-b16cf25a1c4d">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="38fd77fc-9cf9-4a5b-853a-d0543342a520">
+              <TableID>dbo_Fact_OrderLines</TableID>
+              <ColumnID>Orderlineskey</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="8926c719-7396-4a64-8faf-3f6140d85572">
+          <CubeDimensionID>Fact Order Lines</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="7866c6b5-3aca-4adf-876e-ac06aba5417d">
+              <AttributeID>Orderlineskey</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="a5f0b998-69d6-4617-abce-068eca76233a">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="d3991068-7981-400f-8d91-347701246d12">
+                    <TableID>dbo_Fact_OrderLines</TableID>
+                    <ColumnID>Orderlineskey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="c01a37b7-6754-494e-90b9-9051699e4168">
+          <CubeDimensionID>Dim Store</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="98314497-57d8-4758-a4e3-b30c323cbe47">
+              <AttributeID>Store Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="be314b86-f763-4511-8857-9678682fba67">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="9f0f925c-8eb9-4ed6-9c47-65d8102d537b">
+                    <TableID>dbo_Fact_OrderLines</TableID>
+                    <ColumnID>StoreKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="975b69e0-1767-463f-9785-5285986ce5b7">
+    <DataSourceViewID>Global Electronics Retailer - View</DataSourceViewID>
+  </Source>
+  <MdxScripts>
+    <MdxScript dwd:design-time-name="f2768e2c-3f81-4bf8-a6d1-0072d3cd1d7a">
+      <ID>MdxScript</ID>
+      <Name>MdxScript</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <Commands>
+        <Command>
+          <Text>/*
+The CALCULATE command controls the aggregation of leaf cells in the cube.
+If the CALCULATE command is deleted or modified, the data within the cube is affected.
+You should edit this command only if you manually specify how the cube is aggregated.
+*/
+CALCULATE; </Text>
+        </Command>
+      </Commands>
+    </MdxScript>
+  </MdxScripts>
+  <Kpis>
+    <Kpi dwd:design-time-name="24e13a3e-bcb2-4607-b66b-0e1c000bf192">
+      <ID>KPI</ID>
+      <Name>KPI Linetotal</Name>
+      <Value>[Measures].[Line Total]</Value>
+      <Goal>20000</Goal>
+      <Status>case
+when KPIvalue("KPI Linetotal")&gt;20000 then 1
+when KPIvalue("KPI Linetotal")&lt;20000 then -1
+else 0
+end</Status>
+      <TrendGraphic>Standard Arrow</TrendGraphic>
+      <StatusGraphic>Road Signs</StatusGraphic>
+    </Kpi>
+  </Kpis>
+</Cube>

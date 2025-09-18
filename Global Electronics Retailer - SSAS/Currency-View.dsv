@@ -1,0 +1,122 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="edf4d703-650c-4598-bac1-19d338144e16" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Currency-View</ID>
+  <Name>Currency-View</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout />
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>0</DiagramViewPortLeft>
+            <DiagramViewPortTop>0</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>Global Electronics Retailer DWH</DataSourceID>
+  <Schema>
+    <xs:schema id="Currency-View" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="Currency-View" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="46229afe-87c2-4e84-aa0d-d549a144cb76">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dbo_Dim_Currency" msprop:DbTableName="Dim_Currency" msprop:FriendlyName="Dim_Currency" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="a4f3bf09-542a-437f-941e-4223ed2fde29">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Currencykey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="Currencykey" msprop:DbColumnName="Currencykey" msprop:design-time-name="d01f58c2-8770-4532-918d-459901d616e4" type="xs:int" />
+                  <xs:element name="RateDate" msprop:FriendlyName="RateDate" msprop:DbColumnName="RateDate" msprop:design-time-name="796fd92a-ff91-481e-b645-589a48c78677" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CurrencyCode" msprop:FriendlyName="CurrencyCode" msprop:DbColumnName="CurrencyCode" msprop:design-time-name="640fb5bf-494a-4882-996d-fc781a74fff3" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ExchangeRate" msprop:FriendlyName="ExchangeRate" msprop:DbColumnName="ExchangeRate" msprop:design-time-name="ca18e7ff-0184-4f3b-ae9b-b5daf491baab" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Fact_OrderLines" msprop:DbTableName="Fact_OrderLines" msprop:FriendlyName="Fact_OrderLines" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="570b6d49-be28-4112-a6de-f3e55da34b2c">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Orderlineskey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="Orderlineskey" msprop:DbColumnName="Orderlineskey" msprop:design-time-name="dd0112d5-69f9-4c65-acbd-11246a79585b" type="xs:int" />
+                  <xs:element name="OrderNumber" msprop:FriendlyName="OrderNumber" msprop:DbColumnName="OrderNumber" msprop:design-time-name="fb3134cd-a0eb-4458-92aa-4e75a715ae2b" type="xs:int" minOccurs="0" />
+                  <xs:element name="LineItem" msprop:FriendlyName="LineItem" msprop:DbColumnName="LineItem" msprop:design-time-name="1b26c3da-5c4f-442f-aba7-1d1ef3a74c41" type="xs:int" minOccurs="0" />
+                  <xs:element name="OrderDateKey" msprop:FriendlyName="OrderDateKey" msprop:DbColumnName="OrderDateKey" msprop:design-time-name="8fa5f0e6-5540-4b5d-a262-b6cbe96c0ff9" type="xs:int" minOccurs="0" />
+                  <xs:element name="DeliveryDateKey" msprop:FriendlyName="DeliveryDateKey" msprop:DbColumnName="DeliveryDateKey" msprop:design-time-name="92f7e104-324e-43fd-bd0e-9ad19907c946" type="xs:int" minOccurs="0" />
+                  <xs:element name="OrderDate" msprop:FriendlyName="OrderDate" msprop:DbColumnName="OrderDate" msprop:design-time-name="db0bf216-25ba-4874-854d-098207a842d6" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="DeliveryDate" msprop:FriendlyName="DeliveryDate" msprop:DbColumnName="DeliveryDate" msprop:design-time-name="c589b8b5-8c2c-4edb-840c-3f747d41cabe" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ProductKey" msprop:FriendlyName="ProductKey" msprop:DbColumnName="ProductKey" msprop:design-time-name="1dfb31c6-4734-4bdb-9e49-f13fce71d05a" type="xs:int" minOccurs="0" />
+                  <xs:element name="CustomerKey" msprop:FriendlyName="CustomerKey" msprop:DbColumnName="CustomerKey" msprop:design-time-name="23fe935a-bebf-414e-a83c-a981c60ce27d" type="xs:int" minOccurs="0" />
+                  <xs:element name="StoreKey" msprop:FriendlyName="StoreKey" msprop:DbColumnName="StoreKey" msprop:design-time-name="7a7a8d8b-a5b9-4119-8576-4007c3f99df9" type="xs:int" minOccurs="0" />
+                  <xs:element name="Currencykey" msprop:FriendlyName="Currencykey" msprop:DbColumnName="Currencykey" msprop:design-time-name="dd0da56d-7e0f-4d34-b162-a199401afc01" type="xs:int" minOccurs="0" />
+                  <xs:element name="Quantity" msprop:FriendlyName="Quantity" msprop:DbColumnName="Quantity" msprop:design-time-name="1f69cc1e-b9e0-4d49-b816-c73a01f4f5f4" type="xs:int" minOccurs="0" />
+                  <xs:element name="LineTotal" msprop:FriendlyName="LineTotal" msprop:DbColumnName="LineTotal" msprop:design-time-name="895aea51-92e1-4beb-b535-34341cb492c6" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="TaxAmt" msprop:FriendlyName="TaxAmt" msprop:DbColumnName="TaxAmt" msprop:design-time-name="dcbb4728-3af3-406f-92e3-e0cd27a94780" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="FreightAmt" msprop:FriendlyName="FreightAmt" msprop:DbColumnName="FreightAmt" msprop:design-time-name="9268f3ce-7d9a-4258-aeab-efe11210adf5" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="OfflineOrderFlag" msprop:FriendlyName="OfflineOrderFlag" msprop:DbColumnName="OfflineOrderFlag" msprop:design-time-name="adb97db2-cbd5-47ae-8ebc-438d26ea3a21" type="xs:boolean" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Currency" />
+          <xs:field xpath="Currencykey" />
+        </xs:unique>
+        <xs:unique name="dbo_Fact_OrderLines_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Fact_OrderLines" />
+          <xs:field xpath="Orderlineskey" />
+        </xs:unique>
+        <xs:keyref name="FK__Fact_Orde__Curre__440B1D61" refer="Constraint1">
+          <xs:selector xpath=".//dbo_Fact_OrderLines" />
+          <xs:field xpath="Currencykey" />
+        </xs:keyref>
+      </xs:element>
+    </xs:schema>
+    <Currency-View xmlns="" />
+  </Schema>
+</DataSourceView>

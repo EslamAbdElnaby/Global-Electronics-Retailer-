@@ -1,0 +1,145 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="8984f6cb-b081-4b99-acb7-c80ed601d6f8" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Products-View</ID>
+  <Name>Products-View</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout />
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>0</DiagramViewPortLeft>
+            <DiagramViewPortTop>0</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>Global Electronics Retailer DWH</DataSourceID>
+  <Schema>
+    <xs:schema id="Products-View" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="Products-View" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="4776851d-e83e-4a69-a65c-d8b251701495">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dbo_Fact_OrderLines" msprop:DbTableName="Fact_OrderLines" msprop:FriendlyName="Fact_OrderLines" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="a2918652-1125-470c-abd1-e92f5e9227f7">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Orderlineskey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="Orderlineskey" msprop:DbColumnName="Orderlineskey" msprop:design-time-name="47fcc644-721f-4905-b200-21b9b44c2669" type="xs:int" />
+                  <xs:element name="OrderNumber" msprop:FriendlyName="OrderNumber" msprop:DbColumnName="OrderNumber" msprop:design-time-name="dc71d957-8e29-4176-ae99-057a1db94b26" type="xs:int" minOccurs="0" />
+                  <xs:element name="LineItem" msprop:FriendlyName="LineItem" msprop:DbColumnName="LineItem" msprop:design-time-name="93639dea-8efb-4224-bc19-2f5e10c03502" type="xs:int" minOccurs="0" />
+                  <xs:element name="OrderDateKey" msprop:FriendlyName="OrderDateKey" msprop:DbColumnName="OrderDateKey" msprop:design-time-name="a54e848a-ed65-4c07-ab77-8ddc38cd55f8" type="xs:int" minOccurs="0" />
+                  <xs:element name="DeliveryDateKey" msprop:FriendlyName="DeliveryDateKey" msprop:DbColumnName="DeliveryDateKey" msprop:design-time-name="6e3c03a6-8113-48df-b679-e0266c57fc6e" type="xs:int" minOccurs="0" />
+                  <xs:element name="OrderDate" msprop:FriendlyName="OrderDate" msprop:DbColumnName="OrderDate" msprop:design-time-name="ec6a45d6-0e69-40e7-b7ba-3d3c54dbb613" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="DeliveryDate" msprop:FriendlyName="DeliveryDate" msprop:DbColumnName="DeliveryDate" msprop:design-time-name="560f2867-2748-4908-bf49-e58888c809cd" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ProductKey" msprop:FriendlyName="ProductKey" msprop:DbColumnName="ProductKey" msprop:design-time-name="a7e6086b-6f46-4f6d-a186-088e62ff9f8d" type="xs:int" minOccurs="0" />
+                  <xs:element name="CustomerKey" msprop:FriendlyName="CustomerKey" msprop:DbColumnName="CustomerKey" msprop:design-time-name="cb9f6523-6ff5-4e3d-a1ca-f2362ecaf004" type="xs:int" minOccurs="0" />
+                  <xs:element name="StoreKey" msprop:FriendlyName="StoreKey" msprop:DbColumnName="StoreKey" msprop:design-time-name="91037352-e007-4a24-9feb-3a9905687b89" type="xs:int" minOccurs="0" />
+                  <xs:element name="Currencykey" msprop:FriendlyName="Currencykey" msprop:DbColumnName="Currencykey" msprop:design-time-name="fcc4eb4b-c70e-4266-bca0-15c4d5261702" type="xs:int" minOccurs="0" />
+                  <xs:element name="Quantity" msprop:FriendlyName="Quantity" msprop:DbColumnName="Quantity" msprop:design-time-name="54327e89-695b-45b5-9b99-5e84782c8c78" type="xs:int" minOccurs="0" />
+                  <xs:element name="LineTotal" msprop:FriendlyName="LineTotal" msprop:DbColumnName="LineTotal" msprop:design-time-name="de27c0a9-6b24-4579-870d-2534ea4a689c" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="TaxAmt" msprop:FriendlyName="TaxAmt" msprop:DbColumnName="TaxAmt" msprop:design-time-name="f103c175-3f9b-4c97-bda2-ee119a3b0398" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="FreightAmt" msprop:FriendlyName="FreightAmt" msprop:DbColumnName="FreightAmt" msprop:design-time-name="d2d388ad-99c7-4d7c-9f50-a291d2c41311" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="OfflineOrderFlag" msprop:FriendlyName="OfflineOrderFlag" msprop:DbColumnName="OfflineOrderFlag" msprop:design-time-name="ace959e4-62e2-49fe-bcd9-4dd99ae50df0" type="xs:boolean" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Dim_Product" msprop:DbTableName="Dim_Product" msprop:FriendlyName="Dim_Product" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="127c14c7-800e-4143-bdfb-485b0e92e0f2">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ProductKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="ProductKey" msprop:DbColumnName="ProductKey" msprop:design-time-name="6f8087b1-cb73-4ad1-adf9-c79e48d86b18" type="xs:int" />
+                  <xs:element name="ProductID" msprop:FriendlyName="ProductID" msprop:DbColumnName="ProductID" msprop:design-time-name="f52ffb19-1593-48a9-a5ed-314d52ce6670" type="xs:int" minOccurs="0" />
+                  <xs:element name="Product" msprop:FriendlyName="Product" msprop:DbColumnName="Product" msprop:design-time-name="d0150ef9-f481-4b33-8550-50bd9134011e" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="1073741823" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Unit_Cost_USD" msprop:FriendlyName="Unit_Cost_USD" msprop:DbColumnName="Unit_Cost_USD" msprop:design-time-name="dd5e3b83-dc6f-4efe-9113-352fa2cde944" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="Unit_Price_USD" msprop:FriendlyName="Unit_Price_USD" msprop:DbColumnName="Unit_Price_USD" msprop:design-time-name="fb4e7228-23a1-44c7-a28e-0dec2c59b19c" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="Brand" msprop:FriendlyName="Brand" msprop:DbColumnName="Brand" msprop:design-time-name="48331cca-a5bc-40ec-94df-01839683f175" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Color" msprop:FriendlyName="Color" msprop:DbColumnName="Color" msprop:design-time-name="8cbe66a9-36ef-4588-bd97-c9aa5c35466a" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Subcategory" msprop:FriendlyName="Subcategory" msprop:DbColumnName="Subcategory" msprop:design-time-name="423efacb-b8ce-4607-aea0-25ce14b7b6d1" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Category" msprop:FriendlyName="Category" msprop:DbColumnName="Category" msprop:design-time-name="2d869267-b3ae-4f31-b95f-68570ef5569e" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Fact_OrderLines" />
+          <xs:field xpath="Orderlineskey" />
+        </xs:unique>
+        <xs:unique name="dbo_Dim_Product_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Product" />
+          <xs:field xpath="ProductKey" />
+        </xs:unique>
+        <xs:keyref name="FK__Fact_Orde__Produ__412EB0B6" refer="dbo_Dim_Product_Constraint1">
+          <xs:selector xpath=".//dbo_Fact_OrderLines" />
+          <xs:field xpath="ProductKey" />
+        </xs:keyref>
+      </xs:element>
+    </xs:schema>
+    <Products-View xmlns="" />
+  </Schema>
+</DataSourceView>
