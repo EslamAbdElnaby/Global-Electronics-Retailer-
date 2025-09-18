@@ -1,0 +1,514 @@
+StateID,State,CountryID
+174,Falkirk,7
+175,Ceredigion,7
+176,North East Lincolnshire,7
+177,Aberdeenshire,7
+178,York,7
+179,Pembrokeshire,7
+180,Leicester,7
+181,Highland,7
+182,Tendring,7
+183,Horsham,7
+184,Newport,7
+185,Bristol,7
+186,Newark and Sherwood,7
+187,Argyllshire,7
+188,Lincoln,7
+189,Tamworth,7
+190,Fylde,7
+191,Lewes,7
+192,Rhondda Cynon Taf,7
+193,Bromsgrove,7
+194,Ripon,7
+195,Cornwall,7
+196,South Lanarkshire,7
+197,Shropshire,7
+198,Perth and Kinross,7
+199,Crawley,7
+200,Staffordshire,7
+201,Mendip,7
+202,Forest Heath,7
+203,Moray,7
+204,Bracknell Forest,7
+205,Anglesey,7
+206,Bolsover,7
+207,Calderdale,7
+208,Ashford,7
+209,Sussex,7
+210,Darlington,7
+211,East Devon,7
+212,Monmouthshire,7
+213,Gloucester,7
+214,Mid Devon,7
+215,Somerset,7
+216,Hereford,7
+217,Bath and North East Somerset,7
+218,Bassetlaw,7
+219,Christchurch,7
+220,West Berkshire,7
+221,Gwynedd,7
+222,Suffolk,7
+223,Tewkesbury,7
+224,Colchester,7
+225,Llandrindod Wells,7
+226,Harrogate,7
+227,Winchester,7
+228,Angus,7
+229,Derbyshire Dales,7
+230,Dacorum,7
+231,Suffolk Coastal,7
+232,Wiltshire,7
+233,Leeds,7
+234,Kennet,7
+235,Hampshire,7
+236,Norfolk,7
+237,Northumberland,7
+238,Doncaster,7
+239,Purbeck,7
+240,Wyre Forest,7
+241,Redcar & Cleveland,7
+242,West Dorset,7
+243,Ipswich,7
+244,Powys,7
+245,Midlothian,7
+246,Fife,7
+247,North Ayrshire,7
+248,Carmarthenshire,7
+249,Birmingham,7
+250,South Oxfordshire,7
+251,North Yorkshire,7
+252,Cheshire West and Chester,7
+253,Scottish Borders,7
+254,Lichfield,7
+255,Rushcliffe,7
+256,Arun,7
+257,Dumfriesshire,7
+258,Wakefield,7
+259,Denbighshire,7
+260,Plymouth,7
+261,St Edmundsbury,7
+262,Edinburgh,7
+263,Liverpool,7
+264,Kent,7
+265,Warwick,7
+266,Gedling,7
+267,Shetland,7
+268,Flintshire,7
+269,Gravesham,7
+270,Central Bedfordshire,7
+271,North Dorset,7
+272,Lancaster,7
+273,Breckland,7
+274,East Riding of Yorkshire,7
+275,Exeter,7
+276,Vale of White Horse,7
+277,Cherwell,7
+278,South Holland,7
+279,South Lakeland,7
+280,Stroud,7
+281,Orkney Islands,7
+282,West Lindsey,7
+283,Stratford-on-Avon,7
+284,West Oxfordshire,7
+285,Bedford,7
+286,Rother,7
+287,Isle of Man,7
+288,Swindon,7
+289,Charnwood,7
+290,Waverley,7
+291,Wolverhampton,7
+292,Aylesbury Vale,7
+293,Merton,7
+294,Sevenoaks,7
+295,Allerdale,7
+296,Bolton,7
+297,Selby,7
+298,Berkshire,7
+299,Copeland,7
+300,Chelmsford,7
+301,South Kesteven,7
+302,Cheshire East,7
+303,Boston,7
+304,County Durham,7
+305,Mid Suffolk,7
+306,Wandsworth,7
+307,West Dunbartonshire,7
+308,Erewash,7
+309,Babergh,7
+310,South Hams,7
+311,Wigan,7
+312,South Ayrshire,7
+313,Rotherham,7
+314,Isle of Wight,7
+315,Cotswold,7
+316,Worcester,7
+317,Rutland,7
+318,East Northamptonshire,7
+319,Rugby,7
+320,Stirling,7
+321,North Kesteven,7
+322,Comhairle nan Eilean Siar,7
+323,Walsall,7
+324,Knowsley,7
+325,South Somerset,7
+326,North Lincolnshire,7
+327,South Norfolk,7
+328,Aberdeen,7
+329,Welwyn Hatfield,7
+330,Kirkcudbrightshire,7
+331,Carlisle,7
+332,Hillingdon,7
+333,West Norfolk,7
+334,Kirklees,7
+335,New Forest,7
+336,Swansea,7
+337,Craven,7
+338,Camden,7
+339,North Somerset,7
+340,Teignbridge,7
+341,Melton,7
+342,Conwy,7
+343,Enfield,7
+344,Glasgow,7
+345,Braintree,7
+346,Chichester,7
+347,North Hertfordshire,7
+348,East Lothian,7
+349,Renfrewshire,7
+350,Eden,7
+351,Uttlesford,7
+352,Mid Sussex,7
+353,Peterborough,7
+354,Ashfield,7
+355,Redbridge,7
+356,Sheffield,7
+357,Newcastle,7
+358,Harlow,7
+359,East Hampshire,7
+360,Caerphilly,7
+361,North Warwickshire,7
+362,Brentwood,7
+363,Tameside,7
+364,Brighton and Hove,7
+365,Rossendale,7
+366,Swale,7
+367,Sutton,7
+368,Huntingdonshire,7
+369,St Albans,7
+370,Dudley,7
+371,East Hertfordshire,7
+372,Guildford,7
+373,Cambridge,7
+374,Woking,7
+375,Daventry,7
+376,Vale of Glamorgan,7
+377,East Ayrshire,7
+378,Bradford,7
+379,South Buckinghamshire,7
+380,Merthyr Tydfil,7
+381,West Lothian,7
+382,East Lindsey,7
+383,Hambleton,7
+384,Tower Hamlets,7
+385,Test Valley,7
+386,Dartford,7
+387,Sunderland,7
+388,Medway,7
+389,Rochdale,7
+390,Bury,7
+391,Oxford,7
+392,Bridgend,7
+393,South Derbyshire,7
+394,Milton Keynes,7
+395,Southampton,7
+396,Wokingham,7
+397,Nottingham,7
+398,Stevenage,7
+399,Wirral,7
+400,Dundee,7
+401,Amber Valley,7
+402,Harrow,7
+403,East Dorset,7
+404,Maidstone,7
+405,Wigtownshire,7
+406,Gateshead,7
+407,Telford and Wrekin,7
+408,Wellingborough,7
+409,Runnymede,7
+410,Wrexham,7
+411,Cannock Chase,7
+412,Kensington and Chelsea,7
+413,South Gloucestershire,7
+414,Wycombe,7
+415,South Staffordshire,7
+416,Sandwell,7
+417,Bromley,7
+418,Torridge,7
+419,Burnley,7
+420,Sefton,7
+421,Ribble Valley,7
+422,Chiltern,7
+423,Hastings,7
+424,East Staffordshire,7
+425,Barnet,7
+426,Reigate and Banstead,7
+427,Basildon,7
+428,Tandridge,7
+429,Westminster,7
+430,Warrington,7
+431,West Lancashire,7
+432,Preston,7
+433,Canterbury,7
+434,Wealden,7
+435,Havering,7
+436,West Devon,7
+437,Islington,7
+438,Wyre,7
+439,Kinross-Shire,7
+440,Waveney,7
+441,North Lanarkshire,7
+442,Ely,7
+443,Neath Port Talbot,7
+444,Nuneaton & Bedworth,7
+445,Chesterfield,7
+446,Mole Valley,7
+447,South Northamptonshire,7
+448,Broxbourne,7
+449,Cardiff,7
+450,Hackney,7
+451,Redditch,7
+452,Tunbridge Wells,7
+453,Haringey,7
+454,Malvern Hills,7
+455,Broxtowe,7
+456,Spelthorne,7
+457,Coventry,7
+458,Newmarket,7
+459,Lanarkshire,7
+460,East Dunbartonshire,7
+461,Stockton-on-Tees,7
+64,Reggio Calabria,5
+65,Benevento,5
+66,Vicenza,5
+67,Ferrara,5
+68,Roma,5
+69,Agrigento,5
+70,Imperia,5
+71,Milano,5
+72,Parma,5
+73,Bergamo,5
+74,Ragusa,5
+75,Pordenone,5
+76,Savona,5
+77,Lucca,5
+78,Cuneo,5
+79,L'Aquila,5
+80,Trento,5
+81,Lecce,5
+82,Padova,5
+83,Bologna,5
+84,Salerno,5
+85,Biella,5
+86,Chieti,5
+87,Genova,5
+88,Torino,5
+89,Vibo Valentia,5
+90,Catanzaro,5
+91,Ancona,5
+92,Perugia,5
+93,Latina,5
+94,Belluno,5
+95,Treviso,5
+96,Pavia,5
+97,Mantova,5
+98,Varese,5
+99,Pistoia,5
+100,Nuoro,5
+101,Siena,5
+102,Piacenza,5
+103,Massa,5
+104,Catania,5
+105,Brescia,5
+106,Sassari,5
+107,Rovigo,5
+108,Cremona,5
+109,Firenze,5
+110,Grosseto,5
+111,Caserta,5
+112,Isernia,5
+113,Sondrio,5
+114,Venezia,5
+115,Oristano,5
+116,Messina,5
+117,Livorno,5
+118,Palermo,5
+119,Pisa,5
+120,Verona,5
+121,Como,5
+122,Cosenza,5
+123,Bolzano,5
+124,Novara,5
+125,Avellino,5
+126,Taranto,5
+127,Vercelli,5
+128,Gorizia,5
+129,Modena,5
+130,Frosinone,5
+131,Foggia,5
+132,Alessandria,5
+133,Teramo,5
+134,Bari,5
+135,Udine,5
+136,Ascoli Piceno,5
+137,Trapani,5
+138,Reggio Emilia,5
+139,Cagliari,5
+140,Prato,5
+141,Napoli,5
+142,Asti,5
+143,Siracusa,5
+144,Rieti,5
+145,Trieste,5
+146,Crotone,5
+147,Matera,5
+148,Potenza,5
+149,Macerata,5
+150,Viterbo,5
+151,Arezzo,5
+152,Aosta,5
+153,Campobasso,5
+154,Brindisi,5
+155,Lecco,5
+156,Ravenna,5
+157,La Spezia,5
+158,Pescara,5
+159,Rimini,5
+160,Forli,5
+161,Termi,5
+1,South Australia,1
+2,Western Australia,1
+3,Victoria,1
+4,Queensland,1
+5,Northern Territory,1
+6,New South Wales,1
+7,Tasmania,1
+8,Australian Capital Territory,1
+9,British Columbia,2
+10,Quebec,2
+11,Ontario,2
+12,Alberta,2
+13,Nova Scotia,2
+14,Saskatchewan,2
+15,Nunavut,2
+16,Prince Edward Island,2
+17,Manitoba,2
+18,Newfoundland and Labrador,2
+19,Yukon,2
+20,Northwest Territories,2
+21,New Brunswick,2
+22,Brandenburg,3
+23,Rheinland-Pfalz,3
+24,Freistaat Bayern,3
+25,Baden-Württemberg,3
+26,Nordrhein-Westfalen,3
+27,Niedersachsen,3
+28,Sachsen-Anhalt,3
+29,Mecklenburg-Vorpommern,3
+30,Freistaat Sachsen,3
+31,Freistaat Thüringen,3
+32,Berlin,3
+33,Hessen,3
+34,Saarland,3
+35,Schleswig-Holstein,3
+36,Freie Hansestadt Bremen,3
+37,Hamburg,3
+38,Rhône-Alpes,4
+39,Île-de-France,4
+40,Guyane,4
+41,Alsace,4
+42,Aquitaine,4
+43,Champagne-Ardenne,4
+44,Nord-Pas-de-Calais,4
+45,Guadeloupe,4
+46,Franche-Comté,4
+47,Provence-Alpes-Côte d'Azur,4
+48,Poitou-Charentes,4
+49,Limousin,4
+50,Midi-Pyrénées,4
+51,Picardie,4
+52,Haute-Normandie,4
+53,Auvergne,4
+54,Pays de la Loire,4
+55,Lorraine,4
+56,Basse-Normandie,4
+57,Centre,4
+58,Languedoc-Roussillon,4
+59,Martinique,4
+60,Bourgogne,4
+61,Bretagne,4
+62,Corse,4
+63,Mayotte,4
+162,Limburg,6
+163,Utrecht,6
+164,Noord-Holland,6
+165,Noord-Brabant,6
+166,Gelderland,6
+167,Friesland,6
+168,Groningen,6
+169,Drenthe,6
+170,Zuid-Holland,6
+171,Flevoland,6
+172,Overijssel,6
+173,Zeeland,6
+462,California,8
+463,North Carolina,8
+464,Maryland,8
+465,Hawaii,8
+466,Colorado,8
+467,Florida,8
+468,Michigan,8
+469,Alabama,8
+470,Missouri,8
+471,Illinois,8
+472,New York,8
+473,Texas,8
+474,Mississippi,8
+475,Georgia,8
+476,Utah,8
+477,Delaware,8
+478,Wisconsin,8
+479,New Hampshire,8
+480,Kansas,8
+481,Vermont,8
+482,Nevada,8
+483,Pennsylvania,8
+484,Massachusetts,8
+485,Washington,8
+486,New Jersey,8
+487,Virginia,8
+488,Ohio,8
+489,Iowa,8
+490,Kentucky,8
+491,Washington DC,8
+492,Arkansas,8
+493,Oklahoma,8
+494,Oregon,8
+495,Maine,8
+496,Idaho,8
+497,Minnesota,8
+498,Arizona,8
+499,Indiana,8
+500,Connecticut,8
+501,West Virginia,8
+502,Nebraska,8
+503,Tennessee,8
+504,Louisiana,8
+505,Alaska,8
+506,North Dakota,8
+507,Montana,8
+508,South Carolina,8
+509,New Mexico,8
+510,Rhode Island,8
+511,South Dakota,8
+512,Wyoming,8
+1000,online,1000
