@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\youssef\\Desktop\\Report Project_For Final_project\\Report Project_For Final_project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F9CDE8A-5A68-0B00-941B-084494E09ACA}|Report Project_For Final_project\\Report Project_For Final_project.rptproj|C:\\Users\\youssef\\Desktop\\Report Project_For Final_project\\Report Project_For Final_project\\Report Project_For Final_project\\Average Tax Rate by Country.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}",
+      "RelativeMoniker": "D:0:0:{8F9CDE8A-5A68-0B00-941B-084494E09ACA}|Report Project_For Final_project\\Report Project_For Final_project.rptproj|solutionrelative:Report Project_For Final_project\\Average Tax Rate by Country.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F9CDE8A-5A68-0B00-941B-084494E09ACA}|Report Project_For Final_project\\Report Project_For Final_project.rptproj|C:\\Users\\youssef\\Desktop\\Report Project_For Final_project\\Report Project_For Final_project\\Report Project_For Final_project\\Brand Prformance Analysis.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}",
+      "RelativeMoniker": "D:0:0:{8F9CDE8A-5A68-0B00-941B-084494E09ACA}|Report Project_For Final_project\\Report Project_For Final_project.rptproj|solutionrelative:Report Project_For Final_project\\Brand Prformance Analysis.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F9CDE8A-5A68-0B00-941B-084494E09ACA}|Report Project_For Final_project\\Report Project_For Final_project.rptproj|C:\\Users\\youssef\\Desktop\\Report Project_For Final_project\\Report Project_For Final_project\\Report Project_For Final_project\\Top 10 Brand Costs.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}",
+      "RelativeMoniker": "D:0:0:{8F9CDE8A-5A68-0B00-941B-084494E09ACA}|Report Project_For Final_project\\Report Project_For Final_project.rptproj|solutionrelative:Report Project_For Final_project\\Top 10 Brand Costs.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F9CDE8A-5A68-0B00-941B-084494E09ACA}|Report Project_For Final_project\\Report Project_For Final_project.rptproj|C:\\Users\\youssef\\Desktop\\Report Project_For Final_project\\Report Project_For Final_project\\Report Project_For Final_project\\Categories by Profit.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}",
+      "RelativeMoniker": "D:0:0:{8F9CDE8A-5A68-0B00-941B-084494E09ACA}|Report Project_For Final_project\\Report Project_For Final_project.rptproj|solutionrelative:Report Project_For Final_project\\Categories by Profit.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a83394e3-39c2-4678-a3c8-364b69d78fd3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Top 10 Brand Costs.rdl [Design]",
+              "DocumentMoniker": "C:\\Users\\youssef\\Desktop\\Report Project_For Final_project\\Report Project_For Final_project\\Report Project_For Final_project\\Top 10 Brand Costs.rdl",
+              "RelativeDocumentMoniker": "Report Project_For Final_project\\Top 10 Brand Costs.rdl",
+              "ToolTip": "C:\\Users\\youssef\\Desktop\\Report Project_For Final_project\\Report Project_For Final_project\\Report Project_For Final_project\\Top 10 Brand Costs.rdl [Design]",
+              "RelativeToolTip": "Report Project_For Final_project\\Top 10 Brand Costs.rdl [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-18T21:24:58.581Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Brand Prformance Analysis.rdl [Design]",
+              "DocumentMoniker": "C:\\Users\\youssef\\Desktop\\Report Project_For Final_project\\Report Project_For Final_project\\Report Project_For Final_project\\Brand Prformance Analysis.rdl",
+              "RelativeDocumentMoniker": "Report Project_For Final_project\\Brand Prformance Analysis.rdl",
+              "ToolTip": "C:\\Users\\youssef\\Desktop\\Report Project_For Final_project\\Report Project_For Final_project\\Report Project_For Final_project\\Brand Prformance Analysis.rdl [Design]",
+              "RelativeToolTip": "Report Project_For Final_project\\Brand Prformance Analysis.rdl [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-07-25T15:30:55.164Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Categories by Profit.rdl [Design]",
+              "DocumentMoniker": "C:\\Users\\youssef\\Desktop\\Report Project_For Final_project\\Report Project_For Final_project\\Report Project_For Final_project\\Categories by Profit.rdl",
+              "RelativeDocumentMoniker": "Report Project_For Final_project\\Categories by Profit.rdl",
+              "ToolTip": "C:\\Users\\youssef\\Desktop\\Report Project_For Final_project\\Report Project_For Final_project\\Report Project_For Final_project\\Categories by Profit.rdl [Design]",
+              "RelativeToolTip": "Report Project_For Final_project\\Categories by Profit.rdl [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-07-25T16:00:05.16Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Average Tax Rate by Country.rdl [Design]",
+              "DocumentMoniker": "C:\\Users\\youssef\\Desktop\\Report Project_For Final_project\\Report Project_For Final_project\\Report Project_For Final_project\\Average Tax Rate by Country.rdl",
+              "RelativeDocumentMoniker": "Report Project_For Final_project\\Average Tax Rate by Country.rdl",
+              "ToolTip": "C:\\Users\\youssef\\Desktop\\Report Project_For Final_project\\Report Project_For Final_project\\Report Project_For Final_project\\Average Tax Rate by Country.rdl [Design]",
+              "RelativeToolTip": "Report Project_For Final_project\\Average Tax Rate by Country.rdl [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-07-25T16:22:56.713Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
